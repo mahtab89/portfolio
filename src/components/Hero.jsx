@@ -124,7 +124,20 @@ export default function Hero() {
             >
               About Me
             </motion.a>
+            <motion.a
+              href="/Mahtab_resume.pdf"
+              download="Mahtab_resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm"
+              style={{ borderColor: "rgba(34,211,238,0.35)", color: "#67e8f9", border: "1px solid rgba(34,211,238,0.35)" }}
+              whileHover={{ scale: 1.04, backgroundColor: "rgba(34,211,238,0.07)", borderColor: "rgba(34,211,238,0.6)" }}
+              whileTap={{ scale: 0.97 }}
+            >
+              ↓ Download CV
+            </motion.a>
           </motion.div>
+
 
           {/* Socials */}
           <motion.div
