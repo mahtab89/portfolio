@@ -32,7 +32,7 @@ This is my **personal 3D portfolio website** — built from scratch as a 1st-yea
 
 ## 🚀 Live Demo
 
-> 🔗 **[mahtabyasin.dev](https://github.com/mahtab89)** *(replace with your live URL)*
+> 🔗  *(currently not available)*
 
 ---
 
